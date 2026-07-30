@@ -1,0 +1,8 @@
+node_modules
+dist
+build
+.output
+coverage
+.turbo
+miniprogram_npm
+pnpm-lock.yaml
