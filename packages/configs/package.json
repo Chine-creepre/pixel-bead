@@ -1,0 +1,12 @@
+{
+  "name": "@pixel-bead/configs",
+  "version": "0.0.1",
+  "private": true,
+  "type": "module",
+  "files": [
+    "tsconfig"
+  ],
+  "exports": {
+    "./tsconfig/base.json": "./tsconfig/base.json"
+  }
+}
