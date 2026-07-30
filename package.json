@@ -7,13 +7,18 @@
   "type": "module",
   "private": true,
   "scripts": {
-    "dev:miniprogram": "",
-    "dev:server": "",
-    "dev:admin": "",
-    "build:miniprogram": "",
-    "build:server": "",
-    "build:admin": "",
+    "dev": "turbo run dev --parallel",
+    "dev:miniprogram": "pnpm --filter @pixel-bead/mini-program dev",
+    "dev:service": "pnpm --filter @pixel-bead/service dev",
+    "dev:admin": "pnpm --filter @pixel-bead/admin dev",
+
+    "build": "turbo run build",
+    "build:miniprogram": "pnpm --filter @pixel-bead/mini-program build",
+    "build:service": "pnpm --filter @pixel-bead/service build",
+    "build:admin": "pnpm --filter @pixel-bead/admin build",
+    
     "lint": "turbo lint",
+    
     "clean": "turbo run clean && rimraf node_modules"
   },
   "license": "ISC",
@@ -23,9 +28,7 @@
     "pnpm": ">=10"
   },
   "devDependencies": {
-    "esbuild": "^0.27.2",
     "rimraf": "^6.1.2",
-    "tsdown": "^0.20.3",
     "turbo": "^2.8.3",
     "typescript": "^5.9.3"
   }

@@ -2,23 +2,14 @@
   "$schema": "https://turbo.build/schema.json",
   "ui": "tui",
   "tasks": {
-    "dev:core": {
-      "cache": false,
-      "persistent": true
-    },
-    "build:core": {
-      "outputs": ["dist/**"]
-    },
     "dev": {
-      "dependsOn": ["^dev:core"],
       "cache": false,
       "persistent": true
     },
     "build": {
-      "dependsOn": ["^build:core"],
+      "dependsOn": ["^build"],
       "outputs": ["dist/**", ".output/**", "build/**"]
     },
-
     "lint": {
       "dependsOn": ["^lint"],
       "outputs": []
@@ -28,8 +19,8 @@
       "outputs": []
     },
     "test": {
-      "dependsOn": ["^test"],
-      "outputs": []
+      "dependsOn": ["^build"],
+      "outputs": ["coverage/**"]
     },
     "clean": {
       "cache": false
